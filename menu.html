@@ -14,24 +14,12 @@ permalink: /menu/
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="apple-touch-icon" href="/favicon.png">
 
-  <meta
-    name="description"
-    content="Explore brunch, lunch, dinner, dessert, and drink menus at Supergeil Detroit."
-  >
+  <meta name="description" content="Explore brunch, lunch, dinner, dessert, and drink menus at Supergeil Detroit.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rye&display=swap"
-    rel="stylesheet"
-  >
-
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-    referrerpolicy="no-referrer"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
 
   <style>
     :root {
@@ -185,10 +173,9 @@ permalink: /menu/
       background: transparent;
       font-size: 25px;
       cursor: pointer;
-      transition:
-        color .22s ease,
-        background .22s ease,
-        transform .22s ease;
+      transition: color .22s ease,
+                  background .22s ease,
+                  transform .22s ease;
     }
 
     .mobile-toggle:hover,
@@ -356,8 +343,6 @@ permalink: /menu/
       margin: 0 auto;
     }
 
-    /* Single menus match individual two-column menus */
-
     .menu-pages.single,
     .menu-pages.single.wide,
     .menu-pages.single.portrait {
@@ -376,9 +361,8 @@ permalink: /menu/
       padding: 12px;
       background: #fff;
       box-shadow: 0 22px 48px rgba(35, 26, 18, .16);
-      transition:
-        transform .3s ease,
-        box-shadow .3s ease;
+      transition: transform .3s ease,
+                  box-shadow .3s ease;
     }
 
     .menu-page-frame:nth-child(odd) {
@@ -408,13 +392,6 @@ permalink: /menu/
     #brunch .menu-pages,
     #lunch .menu-pages {
       --menu-image-width: 450px;
-    }
-
-    #brunch .menu-page-frame img,
-    #lunch .menu-page-frame img {
-      width: 100%;
-      height: auto;
-      object-fit: contain;
     }
 
     /* FOOTER */
@@ -467,10 +444,9 @@ permalink: /menu/
       font-family: "Inter", sans-serif;
       font-size: 15px;
       font-weight: 600;
-      transition:
-        color .22s ease,
-        gap .22s ease,
-        transform .22s ease;
+      transition: color .22s ease,
+                  gap .22s ease,
+                  transform .22s ease;
     }
 
     .directions-link:hover,
@@ -542,10 +518,9 @@ permalink: /menu/
       line-height: 1;
       text-decoration: none;
       box-shadow: inset 0 0 0 2px #111;
-      transition:
-        transform .22s ease,
-        background .22s ease,
-        color .22s ease;
+      transition: transform .22s ease,
+                  background .22s ease,
+                  color .22s ease;
     }
 
     .social-links a:hover,
@@ -571,9 +546,8 @@ permalink: /menu/
     .reveal {
       opacity: 0;
       transform: translateY(28px);
-      transition:
-        opacity .75s ease,
-        transform .75s cubic-bezier(.2, .8, .2, 1);
+      transition: opacity .75s ease,
+                  transform .75s cubic-bezier(.2, .8, .2, 1);
     }
 
     .reveal.is-visible {
@@ -675,8 +649,6 @@ permalink: /menu/
         top: calc(var(--header-height, 92px) - 1px);
       }
 
-      /* Consistent menu sizes on mobile and tablet */
-
       .menu-pages,
       .menu-pages.single,
       .menu-pages.single.wide,
@@ -685,8 +657,6 @@ permalink: /menu/
         width: min(var(--menu-image-width), 100%);
         margin: 0 auto;
       }
-
-      /* Keep menu images straight on mobile */
 
       .menu-page-frame,
       .menu-page-frame:nth-child(odd),
@@ -758,15 +728,8 @@ permalink: /menu/
     }
   </style>
 
-  <script
-    src="https://supergeildetroit.com/content/site-content.js"
-    defer
-  ></script>
-
-  <script
-    src="https://supergeildetroit.com/content/menu.js"
-    defer
-  ></script>
+  <script src="https://supergeildetroit.com/content/site-content.js" defer></script>
+  <script src="https://supergeildetroit.com/content/menu.js" defer></script>
 
 </head>
 
@@ -775,40 +738,17 @@ permalink: /menu/
   <!-- HEADER -->
 
   <header class="site-header" id="site-header">
-
     <div class="header-inner">
 
-      <nav
-        class="nav-group nav-left"
-        aria-label="Primary navigation"
-      >
+      <nav class="nav-group nav-left" aria-label="Primary navigation">
         <a href="about/">About</a>
-
         <a href="upcoming-events/">Upcoming Events</a>
-
-        <a
-          class="active"
-          href="/menu/"
-          aria-current="page"
-        >
-          Menu
-        </a>
-
-        <a href="https://order.toasttab.com/online/supergeil">
-          Order
-        </a>
+        <a class="active" href="/menu/" aria-current="page">Menu</a>
+        <a href="https://order.toasttab.com/online/supergeil">Order</a>
       </nav>
 
-      <a
-        class="brand"
-        href="./"
-        aria-label="Supergeil Home"
-      >
-        <img
-          class="logo"
-          src="images/logo.jpg"
-          alt="Supergeil Detroit Logo"
-        >
+      <a class="brand" href="./" aria-label="Supergeil Home">
+        <img class="logo" src="images/logo.jpg" alt="Supergeil Detroit Logo">
       </a>
 
       <button
@@ -818,16 +758,10 @@ permalink: /menu/
         aria-controls="site-header"
         aria-label="Open navigation"
       >
-        <i
-          class="fa-solid fa-bars"
-          aria-hidden="true"
-        ></i>
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
       </button>
 
-      <nav
-        class="nav-group nav-right"
-        aria-label="Secondary navigation"
-      >
+      <nav class="nav-group nav-right" aria-label="Secondary navigation">
         <a href="gallery/">Gallery</a>
         <a href="events/">Private Events</a>
         <a href="contact/">Contact</a>
@@ -835,7 +769,6 @@ permalink: /menu/
       </nav>
 
     </div>
-
   </header>
 
   <main>
@@ -843,42 +776,29 @@ permalink: /menu/
     <!-- MENU INTRO -->
 
     <section class="menu-intro">
-
       <div class="menu-intro-inner">
-
         <h1>Menus</h1>
-
         <p>
           Thoughtfully crafted from the first bite to the last sip.
         </p>
-
       </div>
-
     </section>
 
     <!-- CATEGORY NAVIGATION -->
 
-    <nav
-      class="category-nav"
-      aria-label="Menu categories"
-    >
-
+    <nav class="category-nav" aria-label="Menu categories">
       <div class="category-nav-inner">
-
         <a href="/menu/#brunch">Brunch</a>
         <a href="/menu/#lunch">Lunch</a>
         <a href="/menu/#dinner">Dinner</a>
         <a href="/menu/#desserts">Desserts</a>
         <a href="/menu/#drinks">Drinks</a>
-
       </div>
-
     </nav>
 
     <!-- BRUNCH -->
 
     <section class="menu-section" id="brunch">
-
       <div class="menu-section-inner">
 
         <h2>Brunch</h2>
@@ -886,108 +806,83 @@ permalink: /menu/
         <div class="menu-pages reveal">
 
           <div class="menu-page-frame">
-
             <img
               src="images/brunch1.jpg"
               alt="Supergeil brunch menu, page one"
             >
-
           </div>
 
           <div class="menu-page-frame">
-
             <img
               src="images/brunch2.jpg"
               alt="Supergeil brunch menu, page two"
             >
-
           </div>
 
         </div>
-
       </div>
-
     </section>
 
     <!-- LUNCH -->
 
     <section class="menu-section" id="lunch">
-
       <div class="menu-section-inner">
 
         <h2>Lunch</h2>
 
         <div class="menu-pages single reveal">
-
           <div class="menu-page-frame">
-
             <img
               src="images/lunch.jpg"
               alt="Supergeil lunch menu"
             >
-
           </div>
-
         </div>
 
       </div>
-
     </section>
 
     <!-- DINNER -->
 
     <section class="menu-section" id="dinner">
-
       <div class="menu-section-inner">
 
         <h2>Dinner</h2>
 
         <div class="menu-pages single wide reveal">
-
           <div class="menu-page-frame">
-
             <img
               src="images/dinner.jpg"
               alt="Supergeil dinner menu"
             >
-
           </div>
-
         </div>
 
       </div>
-
     </section>
 
     <!-- DESSERTS -->
 
     <section class="menu-section" id="desserts">
-
       <div class="menu-section-inner">
 
         <h2>Desserts</h2>
 
         <div class="menu-pages single portrait reveal">
-
           <div class="menu-page-frame">
-
             <img
               src="images/dessert.jpg"
               alt="Supergeil dessert menu"
             >
-
           </div>
-
         </div>
 
       </div>
-
     </section>
 
     <!-- DRINKS -->
 
     <section class="menu-section" id="drinks">
-
       <div class="menu-section-inner">
 
         <h2>Drinks</h2>
@@ -995,27 +890,22 @@ permalink: /menu/
         <div class="menu-pages reveal">
 
           <div class="menu-page-frame">
-
             <img
               src="images/drinks.jpg"
               alt="Supergeil drink menu, page one"
             >
-
           </div>
 
           <div class="menu-page-frame">
-
             <img
               src="images/drinks2.jpg"
               alt="Supergeil drink menu, page two"
             >
-
           </div>
 
         </div>
 
       </div>
-
     </section>
 
   </main>
@@ -1023,7 +913,6 @@ permalink: /menu/
   <!-- FOOTER -->
 
   <footer class="site-footer" id="contact">
-
     <div class="footer-grid">
 
       <!-- LOCATION -->
@@ -1087,25 +976,16 @@ permalink: /menu/
         <h3>Contact</h3>
 
         <p class="contact-phone">
-
-          <a href="tel:3134624133">
-            313-462-4133
-          </a>
-
+          <a href="tel:3134624133">313-462-4133</a>
         </p>
 
         <p class="contact-email">
-
           <a href="mailto:events@supergeildetroit.com">
             events@supergeildetroit.com
           </a>
-
         </p>
 
-        <div
-          class="social-links"
-          aria-label="Social media links"
-        >
+        <div class="social-links" aria-label="Social media links">
 
           <a
             href="https://www.facebook.com/supergeildetroit/"
@@ -1113,10 +993,7 @@ permalink: /menu/
             rel="noopener noreferrer"
             aria-label="Supergeil on Facebook"
           >
-            <i
-              class="fa-brands fa-facebook-f"
-              aria-hidden="true"
-            ></i>
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
           </a>
 
           <a
@@ -1125,10 +1002,7 @@ permalink: /menu/
             rel="noopener noreferrer"
             aria-label="Supergeil on Instagram"
           >
-            <i
-              class="fa-brands fa-instagram"
-              aria-hidden="true"
-            ></i>
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
           </a>
 
         </div>
@@ -1150,9 +1024,7 @@ permalink: /menu/
     window.addEventListener("DOMContentLoaded", () => {
 
       const header = document.querySelector(".site-header");
-
       const toggle = document.querySelector(".mobile-toggle");
-
       const categoryNav = document.querySelector(".category-nav");
 
       /* Sticky header offsets */
@@ -1160,7 +1032,6 @@ permalink: /menu/
       const updateStickyOffsets = () => {
 
         const headerRect = header.getBoundingClientRect();
-
         const headerBottom = Math.ceil(headerRect.bottom);
 
         document.documentElement.style.setProperty(
@@ -1206,7 +1077,6 @@ permalink: /menu/
       toggle.addEventListener("click", () => {
 
         const isOpen = !header.classList.contains("menu-open");
-
         setMobileMenuState(isOpen);
 
       });
@@ -1214,9 +1084,7 @@ permalink: /menu/
       document.querySelectorAll(".nav-group a").forEach((link) => {
 
         link.addEventListener("click", () => {
-
           setMobileMenuState(false);
-
         });
 
       });
@@ -1224,9 +1092,7 @@ permalink: /menu/
       document.addEventListener("keydown", (event) => {
 
         if (event.key === "Escape") {
-
           setMobileMenuState(false);
-
         }
 
       });
@@ -1234,9 +1100,7 @@ permalink: /menu/
       window.addEventListener("resize", () => {
 
         if (window.innerWidth > 880) {
-
           setMobileMenuState(false);
-
         }
 
       });
@@ -1263,7 +1127,6 @@ permalink: /menu/
       window.addEventListener("scroll", () => {
 
         updateHeaderScrollState();
-
         updateStickyOffsets();
 
       }, { passive: true });
@@ -1271,13 +1134,11 @@ permalink: /menu/
       window.addEventListener("resize", () => {
 
         updateHeaderScrollState();
-
         updateStickyOffsets();
 
       });
 
       updateHeaderScrollState();
-
       updateStickyOffsets();
 
       /* Menu reveal animations */
@@ -1295,7 +1156,6 @@ permalink: /menu/
               if (entry.isIntersecting) {
 
                 entry.target.classList.add("is-visible");
-
                 observer.unobserve(entry.target);
 
               }
@@ -1309,17 +1169,13 @@ permalink: /menu/
         );
 
         revealElements.forEach((element) => {
-
           observer.observe(element);
-
         });
 
       } else {
 
         revealElements.forEach((element) => {
-
           element.classList.add("is-visible");
-
         });
 
       }
