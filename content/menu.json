@@ -5,5 +5,15 @@
   ],
   "lunch": [
     "/images/lunch-menu-1.png"
+  ],
+  "dinner": [
+    "/images/dinner-menu-1.png"
+  ],
+  "desserts": [
+    "/images/desserts-1.png"
+  ],
+  "drinks": [
+    "/images/drink-menu-1.png",
+    "/images/drink-menu-2.png"
   ]
 }
