@@ -1,8 +1,9 @@
+
 ---
 permalink: /menu/
 ---
 <!doctype html>
-<html lang="en"> 
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -400,6 +401,20 @@ permalink: /menu/
       object-fit: contain;
       background: #fff;
       border: 8px solid #ece8df;
+    }
+
+    /* SMALLER BRUNCH AND LUNCH MENUS */
+
+    #brunch .menu-pages,
+    #lunch .menu-pages {
+      --menu-image-width: 450px;
+    }
+
+    #brunch .menu-page-frame img,
+    #lunch .menu-page-frame img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
     }
 
     /* FOOTER */
