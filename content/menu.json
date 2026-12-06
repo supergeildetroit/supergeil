@@ -1,1 +1,9 @@
-{}
+{
+  "brunch": [
+    "/images/brunch-menu-1.png",
+    "/images/brunch-menu-2.png"
+  ],
+  "lunch": [
+    "/images/lunch-menu-1.png"
+  ]
+}
